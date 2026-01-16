@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>You Matter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ffd6e8, #fff1c1);
+      font-family: 'Comic Sans MS', 'Segoe UI', cursive;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      text-align: center;
+      animation: float 3s ease-in-out infinite;
+      max-width: 300px;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    h1 {
+      color: #ff4f7a;
+      font-size: 1.8em;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #333;
+      font-size: 1.2em;
+      line-height: 1.5;
+    }
+
+    .emoji {
+      font-size: 2em;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Hey you 💗</h1>
+    <p>
+      You don’t have to earn love.<br>
+      You matter as you are.
+    </p>
+    <div class="emoji">🌸💖🌸</div>
+  </div>
+
+</body>
+</html>
